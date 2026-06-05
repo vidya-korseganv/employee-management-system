@@ -1,0 +1,17 @@
+const employees = [
+  {
+    id: 1,
+    name: "Vidya",
+    role: "Developer",
+  },
+  {
+    id: 2,
+    name: "Apurva",
+    role: "Designer",
+  },
+  {
+    id: 3,
+    name: "Shubhra",
+    role: "Manager",
+  },
+];

@@ -1,0 +1,31 @@
+import { useState, useEffect } from "react";
+
+function Employees() {
+  const [employees, setEmployees] =
+    useState([]);
+
+  useEffect(() => {
+    const mockData = [
+      {
+        id: 1,
+        name: "vidya",
+      },
+      {
+        id: 2,
+        name: "Apurva",
+      },
+    ];
+
+    setEmployees(mockData);
+  }, []);
+
+  return (
+    <div>
+      {employees.map((employee) => (
+        <p key={employee.id}>
+          {employee.name}
+        </p>
+      ))}
+    </div>
+  );
+}

@@ -1,0 +1,22 @@
+import React, { useState } from "react";
+
+function Sidebar() {
+  return <div>Sidebar</div>;
+}
+
+function App() {
+  const [showSidebar, setShowSidebar] = useState(true);
+
+  return React.createElement(
+    "div",
+    null,
+    React.createElement(
+      "button",
+      { onClick: () => setShowSidebar(!showSidebar) },
+      "Toggle Sidebar"
+    ),
+    showSidebar && React.createElement(Sidebar, null)
+  );
+}
+
+export default App;
